@@ -45,7 +45,8 @@ class SahilPahuja:
 - 🤖 **AI Integration**: Exploring LLMs and integrating AI capabilities into development workflows
 - 🧠 **Machine Learning**: Experimenting with AI-powered solutions and intelligent automation
 - 🌟 **Open Source**: Contributing to the developer community (GSSOC'24 Rank 200 🏆)
-- 📚 **Problem Solving**: Tackling challenging algorithmic problems and system design
+- 📚 **Problem Solving**: Tackling challenging algorithmic problems
+- 🚀 System Design: Exploring orchestration, fault tolerance, caching, observability, and production deployments
 
 </td>
 <td width="2%" align="center" valign="middle" style="padding: 0 15px;">
@@ -111,6 +112,13 @@ class SahilPahuja:
 - 🚀 **Production Experience**: Building scalable systems for enterprise deployment
 
 ## 🎯 Featured Projects
+
+### 🤖 [ORQESTRA](https://github.com/pahuja-sahil/orqestra)
+**Autonomous API Integration Platform** | `FastAPI` `LangGraph` `LangChain` `Redis` `PostgreSQL` `Docker`
+- Built a multi-agent platform that analyzes APIs and generates production-ready integration code automatically
+- Designed a fault-tolerant orchestration layer across multiple LLM providers with automatic failover and recovery
+- Implemented RAG-powered validation and self-healing workflows to improve integration reliability and accuracy
+- Built with Planner, Researcher, Code Generator, Evaluator, and Repo Context agents
 
 ### 🔍 [PINGDAEMON](https://github.com/pahuja-sahil/pingdaemon)
 **Website Monitoring System** | `FastAPI` `React` `TypeScript` `PostgreSQL`
