@@ -102,10 +102,6 @@ class SahilPahuja:
 
 ## 🏆 Achievements
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pahuja-sahil&theme=radical&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies"/>
-</div>
-
 - 🥇 **GSSOC'24**: Ranked 200 with 735 points, merged 15 PRs across 3 full-stack projects
 - 🎓 **Academic Excellence**: MCA with 8.8 CGPA, B.Sc with 9.311 CGPA
 - 📊 **Data Impact**: Analyzed 267K+ records, created 6 interactive Tableau dashboards
