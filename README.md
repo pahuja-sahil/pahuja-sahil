@@ -1,166 +1,110 @@
-# Hi there, I'm Sahil Pahuja! 👋
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+LLM+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding Animation"/>
-</div>
-
-## 🚀 About Me
-
-```python
-class SahilPahuja:
-    def __init__(self):
-        self.name = "Sahil Pahuja"
-        self.role = "Software Development Engineer"
-        self.location = "New Delhi, India"
-        self.education = {
-            "mca": "Software Engineering (CGPA: 8.8)",
-            "bsc": "Computer Science (CGPA: 9.311)"
-        }
-        self.current_focus = [
-            "Building scalable solutions & learning",
-            "AI/ML integration & development workflows",
-            "Full-stack development & open source"
-        ]
-    
-    def get_skills(self):
-        return {
-            "languages": ["Python", "JavaScript", "TypeScript", "C++", "C"],
-            "frameworks": ["React.js", "Node.js", "FastAPI", "Express"],
-            "databases": ["MongoDB", "PostgreSQL", "MySQL"],
-            "tools": ["Docker", "Git", "Celery", "Firebase"]
-        }
-```
-
-## 🎯 Current Focus
-
-<table border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="65%" valign="middle">
-
-- 💻 **Full Stack Development**: Building robust web applications with modern technologies
-- 🤖 **AI Integration**: Exploring LLMs and integrating AI capabilities into development workflows
-- 🧠 **Machine Learning**: Experimenting with AI-powered solutions and intelligent automation
-- 🌟 **Open Source**: Contributing to the developer community (GSSOC'24 Rank 200 🏆)
-- 📚 **Problem Solving**: Tackling challenging algorithmic problems
-- 🚀 System Design: Exploring orchestration, fault tolerance, caching, observability, and production deployments
-
-</td>
-<td width="2%" align="center" valign="middle" style="padding: 0 15px;">
-<div style="height: 180px; width: 2px; background: linear-gradient(180deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #ffeaa7); border-radius: 1px; box-shadow: 0 0 8px rgba(255, 107, 107, 0.2);"></div>
-</td>
-<td width="33%" align="center" valign="middle">
-<img alt="AI Coding" width="280" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif">
-</td>
-</tr>
-</table>
-
-## 🛠️ Tech Stack
-
 <div align="center">
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+# Hi, I'm Sahil Pahuja 👋
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=440&lines=AI+%26+Backend+Software+Engineer;Production+LLMs+%7C+LangGraph+%7C+Hybrid+RAG;FastAPI+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis;Building+Systems+That+Hold+Up+Under+Load" alt="Typing SVG" />
+</a>
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools & Platforms
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pahuja-sahil&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pahuja-sahil&theme=radical&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pahuja-sahil&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
-</div>
-
-## 🏆 Achievements
-
-- 🥇 **GSSOC'24**: Ranked 200 with 735 points, merged 15 PRs across 3 full-stack projects
-- 🎓 **Academic Excellence**: MCA with 8.8 CGPA, B.Sc with 9.311 CGPA
-- 📊 **Data Impact**: Analyzed 267K+ records, created 6 interactive Tableau dashboards
-- 🚀 **Production Experience**: Building scalable systems for enterprise deployment
-
-## 🎯 Featured Projects
-
-### 🤖 [ORQESTRA](https://github.com/pahuja-sahil/orqestra)
-**Autonomous API Integration Platform** | `FastAPI` `LangGraph` `LangChain` `Redis` `PostgreSQL` `Docker`
-- Built a multi-agent platform that analyzes APIs and generates production-ready integration code automatically
-- Designed a fault-tolerant orchestration layer across multiple LLM providers with automatic failover and recovery
-- Implemented RAG-powered validation and self-healing workflows to improve integration reliability and accuracy
-- Built with Planner, Researcher, Code Generator, Evaluator, and Repo Context agents
-
-### 🔍 [PINGDAEMON](https://github.com/pahuja-sahil/pingdaemon)
-**Website Monitoring System** | `FastAPI` `React` `TypeScript` `PostgreSQL`
-- Real-time health checks with instant email alerts
-- Interactive dashboard with uptime analytics
-- Mobile-responsive design with production deployment
-
-### 🏕️ [YELPCAMP](https://github.com/pahuja-sahil/yelpcamp)
-**Campground Review Platform** | `Node.js` `Express` `MongoDB`
-- User authentication and campground management
-- Search functionality and review system
-- Responsive design with image uploads
-
-### 📈 [CROP PRODUCTION ANALYSIS](https://github.com/pahuja-sahil/crop-analysis)
-**Agricultural Data Analytics** | `Python` `Tableau`
-- Analysis of 247K crop production records (1997-2015)
-- Interactive dashboards for trend analysis
-- Data-driven insights for agricultural planning
-
-## 🌐 Connect With Me
-
-<div align="center">
+**Software Engineer (AI & Backend)** based in New Delhi, India 🇮🇳  
+*Engineering LLM workflows, agentic systems, and high-throughput backends built for production—not just localhost.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pahuja-sahil)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pahuja-sahil)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/pahuja-sahil)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pahuja.sahil25@gmail.com)
 
 </div>
 
+---
+
+## ⚡ Production Impact
+
+- 🤖 **High-Scale Conversational AI (Carnot Research):** Built backend routes, Meta Webhook listeners, and stateful LangGraph nodes for **SAATHI**, a WhatsApp assistant serving **83K+ users** and **2K concurrent interactions**.
+- 🚀 **Low-Latency LLM Systems (Ardee Foundation):** Engineered a Redis context-window manager and semantic caching layer for **Ask Atlas**, cutting repeat query latency from **~2s to <300ms** across **175+ active users**.
+- ⚙️ **Enterprise Backends & Hybrid RAG (Carnot Research):** Optimized PostgreSQL REST APIs, caching, and on-premise Linux/RBAC services for **NIDMS** (**+35% throughput**, **<300ms latency**) and accelerated **iCarKno** multilingual retrieval by **30%**.
+- 🔄 **Agentic Automation & Cloud (Futurestic):** Architected **n8n + Claude** workflows reclaiming **100+ manual hours**, and shipped a **Node.js/React** retail platform on AWS EC2 onboarding **10+ UK stores**.
+
+---
+
+## 🛠️ Featured Projects
+
+### 🤖 [ORQESTRA](https://github.com/pahuja-sahil/orqestra) — Autonomous API Integration Platform
+[![Live Demo](https://img.shields.io/badge/Live-orqestra.me-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://orqestra.me/)
+`FastAPI` `LangGraph` `ChromaDB` `PostgreSQL` `Redis` `FastMCP` `Langfuse` `Docker`
+
+- **5-Node LangGraph Pipeline:** Planner, repo context, researcher (ChromaDB + Jina embeddings), codegen, and evaluator agents analyze GitHub repos, generate integration code, and open PRs via text or WebSocket voice.
+- **Resilient LLM Routing:** 3-provider failover (**Gemini, OpenRouter, Groq**) with **120s Redis cooldowns**, circuit breakers, and automated evals averaging **7.8/10 across 5 APIs**.
+- **Self-Healing Worker:** Runs **5-minute** HTTP, **SHA-256 docs drift**, and **AST syntax** checks, retrying automated fixes up to **3x** with exponential backoff (**60s–480s**) and Resend email alerts.
+
+### 🔍 [PINGDAEMON](https://github.com/pahuja-sahil/pingdaemon) — Distributed Uptime & Latency Monitor
+[![Live Demo](https://img.shields.io/badge/Live-ping--daemon.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://ping-daemon.vercel.app/)
+`FastAPI` `React` `TypeScript` `PostgreSQL` `Celery` `Resend` `Docker`
+
+- **Smart Monitoring:** Tracks **40+ services** with configurable **5 to 60-minute** HTTP health probes, custom failure thresholds, and state-change Resend email alerts with automatic retries.
+- **Lean Distributed Architecture:** Runs **Celery workers + Beat** using **PostgreSQL as both primary DB and message broker**, deployed via Docker Compose alongside a React analytics dashboard.
+
+---
+
+## 🧰 Tech Stack
+
 <div align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+
+**AI & Agents**  
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![FastMCP](https://img.shields.io/badge/MCP_(FastMCP)-4B0082?style=for-the-badge&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white)
+
+**Backend & Core**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+
+**Data, Cloud & Infra**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+## 🏆 Highlights & Education
+
+- 🥇 **GSSoC '24:** Ranked **#200** (735 points), merging **15 PRs** across 3 full-stack open-source repositories.
+- 🎓 **MCA (Software Engineering):** USICT, GGSIPU — **8.8 CGPA**
+- 🎓 **B.Sc. (H) Computer Science:** Aryabhatta College, University of Delhi — **9.31 CGPA**
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pahuja-sahil&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pahuja-sahil&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pahuja-sahil&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=pahuja-sahil&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</div>
 
-<div align="center">
-  
-  *"Code is like humor. When you have to explain it, it's bad."* – Cory House
-  
+💬 **Open to AI Engineer, Backend Engineer, SDE-1, and Forward Deployed Engineer roles.**  
+*Feel free to reach out—always up for talking distributed systems, LLM reliability, or shipping something cool.*
+
+<img src="https://komarev.com/ghpvc/?username=pahuja-sahil&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
+
+*"Code is like humor. When you have to explain it, it's bad."* — Cory House
+
 </div>
-<!---
-pahuja-sahil/pahuja-sahil is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
